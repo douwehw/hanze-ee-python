@@ -8,10 +8,7 @@ class PendulumWidget(QWidget):
     """Custom PyQt6 widget that draws a digital pendulum at angle theta."""
 
     def __init__(self, parent: QWidget | None = None) -> None:
-        if parent is None:
-            super().__init__()
-        else:
-            super().__init__(parent) # might need to ignore this warning later
+        super().__init__(parent) # pyright: ignore[reportArgumentType]
         self._angle_deg: float = 0.0
 
         self.setMinimumSize(260, 260)
