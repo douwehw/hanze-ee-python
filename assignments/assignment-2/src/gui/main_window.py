@@ -105,7 +105,7 @@ class MainWindow(QMainWindow):
         time_layout = QVBoxLayout(time_group)
         self.time_plot = pg.PlotWidget()
         self.time_plot.setMinimumHeight(220)
-        self.time_plot.setLabel("Left", "Angle (deg)")
+        self.time_plot.setLabel("left", "Angle (deg)")
         self.time_plot.setLabel("bottom", "Time (s)")
         self.time_plot.showGrid(x=True, y=True, alpha=0.3)
         self.angle_curve = self.time_plot.plot(
